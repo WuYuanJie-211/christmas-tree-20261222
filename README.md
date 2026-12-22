@@ -6,8 +6,8 @@
 
 An entry for the make.fun one-liner bounty of the same name. A small
 Python program writes the tree's single sentence of complaint — about
-the family ornaments it has been holding, and the curb it knows is
-coming — to the output file the judge reads.
+the cat that climbed it all night, and the glass icicles now waiting
+for bare feet — to the output file the judge reads.
 
 ## Run
 

@@ -1,14 +1,16 @@
 """Entry for the make.fun one-liner bounty.
 
 Writes the Christmas tree's complaint to entry.txt in the output
-directory so the judge can read it.
+directory so the judge can read it. The grievance: the cat spent
+all night climbing the tree, shaking glass icicles loose, and the
+tree is done warning anyone walking around barefoot.
 """
 
 import os
 
 LINE = (
-    "You hung your mother's ornaments on me, which is pretty intimate "
-    "for someone you're dragging to the curb."
+    "Your cat climbed me all night, so enjoy finding "
+    "the glass icicles barefoot."
 )
 
 
